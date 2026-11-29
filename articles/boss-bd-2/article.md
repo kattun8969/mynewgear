@@ -71,10 +71,10 @@ BD-2のGainを抑え、Levelを上げて後段のディストーションやア�
 
 **少し通なペダルを選びたいなら、Keeley Super Phat Mod。** BD-2のモディファイ文化とつながりのある一台で、Flat／Phat切り替えなど自分好みに調整したいギタリストに向きます。定番のBD-2を知っている人ほど、選ぶ理由が分かりやすい機材です。
 
-**弾く強さで音を変えたいなら、Vivie CALLIONも比較候補。** 同じ音を出すためのコピーではなく、タッチによって表情を変える楽しさに注目したいペダルです。現行の販売状況は別途確認して、購入できる商品だけカードにします。
+**当時の機材レビューを読むならVivie CALLIONの記事も参考になります。** ピッキングによる歪みの変化やアンプとの相性について、過去の実機感想を知ることができます。ただし現行の購入候補としては扱わず、手に入れやすいBD-2・SD-1・OD-3を優先して比較します。
 
 ### サイト内の関連記事
-- [Vivie CALLIONレビュー：弾き方で変わるオーバードライブ](https://mynewgear.cyou/vivie-callion)
+- [Vivie CALLIONの過去の実機レビュー（購入推奨ではありません）](https://mynewgear.cyou/vivie-callion)
 - [YOASOBI／AssHの音作りと代替ペダル](https://mynewgear.cyou/yoasobi-assh)
 - [高いペダルが買えないときの代替機材の探し方](https://mynewgear.cyou/beginner-ef-drive-1)
 
