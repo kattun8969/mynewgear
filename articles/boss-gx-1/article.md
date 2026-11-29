@@ -55,7 +55,6 @@ BOSSのGXシリーズで使われる**AIRD**テクノロジーを搭載し、ア
 
 ### サイト内の関連記事
 - [AMT M-2：アンプらしい音をペダルで作る](https://mynewgear.cyou/amt-electronics-m-2) — プリアンプとマルチの役割を考える
-- [エフェクターは本当に必要？初心者向け解説](https://mynewgear.cyou/https-mynewgear-link-beginner-4-efx1) — はじめて機材を足す前に読みたい
 
 > 【②編集：公開後リンク】MS-50G+／MS-70CDR+記事への内部リンク。NUX MG-300のURLは存在確認後に追加し、未確認URLを公開しない。
 
