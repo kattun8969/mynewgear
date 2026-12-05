@@ -78,6 +78,21 @@
         "sha": "4ff40098ab9c8dd0d11aa2f42cb05516840b6c35"
       },
       "section": "mng-sound-first-v2"
+    },
+    {
+      "id": "zoom-neurig-create-20261205-v1",
+      "action": "create",
+      "slug": "zoom-neurig-guide",
+      "title": "ZOOM NEURIGは買い？ニューラルアンプとBOSS GX-1の違いを解説",
+      "body": {
+        "path": "articles/zoom-neurig/conoha-20261205.html",
+        "sha": "c711ba643f1dade5ce7610cef8ab787f7c3a3648"
+      },
+      "products": [
+        "boss-gx-1",
+        "zoom-ms-70cdr-plus"
+      ],
+      "require_affiliate": true
     }
   ]
 }
