@@ -3,6 +3,22 @@
   "site": "mynewgear",
   "jobs": [
     {
+      "id": "one-ok-rock-toru-20261205-v3",
+      "action": "publish_draft",
+      "slug": "one-ok-rock-toru-soundmake",
+      "post_id": 1452,
+      "products": [
+        "boss-bd-2",
+        "zoom-ms-70cdr-plus",
+        "boss-gx-1"
+      ],
+      "require_affiliate": true,
+      "body": {
+        "path": "articles/one-ok-rock-toru/conoha-20261205.html",
+        "sha": "c045c97e989472618cb122db9af69aca11685fc1"
+      }
+    },
+    {
       "id": "hitsujibungaku-moeka-shiotsuka-20261205-v1",
       "action": "rewrite",
       "slug": "hitsujibungaku-moeka-shiotsuka-soundmake",
