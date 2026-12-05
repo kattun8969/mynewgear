@@ -93,6 +93,23 @@
         "zoom-ms-70cdr-plus"
       ],
       "require_affiliate": true
+    },
+    {
+      "id": "yoasobi-assh-sound-first-20261205-v1",
+      "action": "rewrite",
+      "post_id": 1169,
+      "slug": "yoasobi-assh",
+      "section": "mng-assh-sound-first-v2",
+      "body": {
+        "path": "articles/yoasobi-assh/sound-first-20261205-v1.html",
+        "sha": "2bd4716fcfdbd292e12876e15cbc4247d96ef3e8"
+      },
+      "products": [
+        "boss-bd-2",
+        "zoom-ms-70cdr-plus",
+        "boss-gx-1"
+      ],
+      "require_affiliate": true
     }
   ]
 }
