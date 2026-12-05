@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "site": "mynewgear",
+  "jobs": [
+    {
+      "id": "one-ok-rock-toru-20261205-v1",
+      "action": "publish_draft",
+      "slug": "one-ok-rock-toru-soundmake",
+      "post_id": 1452,
+      "products": [
+        "boss-bd-2",
+        "zoom-ms-70cdr-plus",
+        "boss-gx-1"
+      ],
+      "require_affiliate": true,
+      "body": {
+        "path": "articles/one-ok-rock-toru/conoha-20261205.html",
+        "sha": "0acf7a025fdf510e17bae12aa75cac35e4dab2ea"
+      }
+    },
+    {
+      "id": "hitsujibungaku-moeka-shiotsuka-20261205-v1",
+      "action": "rewrite",
+      "slug": "hitsujibungaku-moeka-shiotsuka-soundmake",
+      "post_id": 1254,
+      "products": [
+        "boss-bd-2",
+        "zoom-ms-70cdr-plus"
+      ],
+      "require_affiliate": true,
+      "body": {
+        "path": "articles/hitsujibungaku-moeka-shiotsuka/sound-first-v2-patch.html",
+        "sha": "b6a250dc8543208da6c77133b0b7139dc7e09378"
+      },
+      "section": "mng-sound-first-v2",
+      "assets": {
+        "hitsujibungaku-cover.webp": {
+          "path": "articles/hitsujibungaku-moeka-shiotsuka/hitsujibungaku-cover.webp",
+          "sha": "5e0d2dff314044b8191581fd953254c6f3c5fe95"
+        }
+      },
+      "featured_image": "hitsujibungaku-cover.webp"
+    },
+    {
+      "id": "saucy-dog-ishihara-20261205-v1",
+      "action": "rewrite",
+      "slug": "saucy-dog-ishihara-soundmake",
+      "post_id": 1445,
+      "products": [
+        "boss-bd-2",
+        "zoom-ms-70cdr-plus"
+      ],
+      "require_affiliate": true,
+      "body": {
+        "path": "articles/saucy-dog-ishihara/conoha-20261205.html",
+        "sha": "4e8bfdb3fc4664df7338756f6c9d8a644d056500"
+      },
+      "section": "mng-sound-first-v2",
+      "assets": {
+        "saucy-dog-sound-guide.webp": {
+          "path": "articles/saucy-dog-ishihara/saucy-dog-sound-guide.webp",
+          "sha": "a5ff02d44d1e292045ce64b275212b213e67564d"
+        }
+      }
+    },
+    {
+      "id": "mrs-green-apple-wakai-20261205-v1",
+      "action": "rewrite",
+      "slug": "mrs-green-apple-wakai-soundmake",
+      "post_id": 1384,
+      "products": [
+        "boss-bd-2",
+        "zoom-ms-70cdr-plus"
+      ],
+      "require_affiliate": true,
+      "body": {
+        "path": "articles/mrs-green-apple-wakai/sound-first-v2-patch.html",
+        "sha": "4ff40098ab9c8dd0d11aa2f42cb05516840b6c35"
+      },
+      "section": "mng-sound-first-v2"
+    }
+  ]
+}
