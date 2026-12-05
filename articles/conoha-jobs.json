@@ -3,7 +3,7 @@
   "site": "mynewgear",
   "jobs": [
     {
-      "id": "one-ok-rock-toru-20261205-v1",
+      "id": "one-ok-rock-toru-20261205-v2",
       "action": "publish_draft",
       "slug": "one-ok-rock-toru-soundmake",
       "post_id": 1452,
@@ -15,7 +15,7 @@
       "require_affiliate": true,
       "body": {
         "path": "articles/one-ok-rock-toru/conoha-20261205.html",
-        "sha": "0acf7a025fdf510e17bae12aa75cac35e4dab2ea"
+        "sha": "b6a0338e3e1b3e937f5a89c0d3a7706fbf70f471"
       }
     },
     {
