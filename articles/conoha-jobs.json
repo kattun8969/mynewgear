@@ -79,6 +79,17 @@
         "boss-gx-1"
       ],
       "require_affiliate": true
+    },
+    {
+      "id": "zoom-neurig-comparison-cards-20261206-v1",
+      "action": "rewrite",
+      "post_id": 1439,
+      "slug": "zoom-neurig-guide",
+      "products": [
+        "boss-gx-1",
+        "zoom-ms-70cdr-plus"
+      ],
+      "require_affiliate": true
     }
   ]
 }
