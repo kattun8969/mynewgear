@@ -90,6 +90,17 @@
         "zoom-ms-70cdr-plus"
       ],
       "require_affiliate": true
+    },
+    {
+      "id": "zoom-neurig-visual-guide-20261206-v1",
+      "action": "rewrite",
+      "post_id": 1439,
+      "slug": "zoom-neurig-guide",
+      "section": "mng-neurig-visual-guide",
+      "body": {
+        "path": "articles/zoom-neurig/visual-guide-20261206.html",
+        "sha": "07f81d6d74931b98981df6c441c27c8796465741"
+      }
     }
   ]
 }
