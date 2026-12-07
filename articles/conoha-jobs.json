@@ -101,6 +101,18 @@
         "path": "articles/zoom-neurig/visual-guide-20261206.html",
         "sha": "07f81d6d74931b98981df6c441c27c8796465741"
       }
+    },
+    {
+      "id": "one-ok-rock-toru-product-cards-20261207-v1",
+      "action": "rewrite",
+      "post_id": 1452,
+      "slug": "one-ok-rock-toru-soundmake",
+      "products": [
+        "boss-bd-2",
+        "boss-gx-1",
+        "zoom-ms-70cdr-plus"
+      ],
+      "require_affiliate": true
     }
   ]
 }
