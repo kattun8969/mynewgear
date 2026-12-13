@@ -113,6 +113,19 @@
         "zoom-ms-70cdr-plus"
       ],
       "require_affiliate": true
+    },
+    {
+      "id": "one-ok-rock-toru-cover-20261213-v1",
+      "action": "rewrite",
+      "post_id": 1452,
+      "slug": "one-ok-rock-toru-soundmake",
+      "assets": {
+        "toru-cover.webp": {
+          "path": "articles/one-ok-rock-toru/toru-cover.webp",
+          "sha": "a3c6ae0dfb18f8fff744a8cbf4ec39cbb54ca20d"
+        }
+      },
+      "featured_image": "toru-cover.webp"
     }
   ]
 }
