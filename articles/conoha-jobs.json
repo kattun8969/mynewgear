@@ -144,6 +144,24 @@
         }
       },
       "featured_image": "caverns-cover.webp"
+    },
+    {
+      "id": "tc-electronic-polytune-3-cover-comparison-20261213-v1",
+      "action": "rewrite",
+      "post_id": 1321,
+      "slug": "tc-electronic-polytune-3-guide",
+      "section": "mng-polytune-choices-20261213",
+      "body": {
+        "path": "articles/tc-electronic-polytune-3/purchase-comparison-20261213.html",
+        "sha": "4f3f5dea7e592f8d323cb55bb1a6f668d9cf0315"
+      },
+      "assets": {
+        "poly-cover.webp": {
+          "path": "articles/tc-electronic-polytune-3/poly-cover.webp",
+          "sha": "a37b2b3e292e4d881b3fbe80991d84ac837b5afc"
+        }
+      },
+      "featured_image": "poly-cover.webp"
     }
   ]
 }
