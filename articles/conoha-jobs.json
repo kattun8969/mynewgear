@@ -126,6 +126,24 @@
         }
       },
       "featured_image": "toru-cover.webp"
+    },
+    {
+      "id": "keeley-caverns-v2-visual-comparison-20261213-v1",
+      "action": "rewrite",
+      "post_id": 1409,
+      "slug": "keeley-caverns-v2-guide",
+      "section": "mng-caverns-compare-20261213",
+      "body": {
+        "path": "articles/keeley-caverns-v2/compare-and-use-20261213.html",
+        "sha": "352bd720152ca7d84505224328dc51fc384c8c7b"
+      },
+      "assets": {
+        "caverns-cover.webp": {
+          "path": "articles/keeley-caverns-v2/caverns-cover.webp",
+          "sha": "536accd15c2f30e0d9331444a06a2e2d7e486dbb"
+        }
+      },
+      "featured_image": "caverns-cover.webp"
     }
   ]
 }
